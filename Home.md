@@ -1,5 +1,5 @@
 ## Norman Lab docs
-### For members of the Norman Lab: past, present, and future!
+**For members of the Norman Lab: past, present, and future!**
 
 **AUTHOR** Stacey Collister | **PUBLISHED** June 23, 2024
 
